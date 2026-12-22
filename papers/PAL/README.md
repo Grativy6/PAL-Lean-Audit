@@ -12,6 +12,8 @@ Historical attacks, recovery and cadence experiments, and nine later batches ret
 - [Nine later batches](<../../Audit/pal-v24-batches/README.md>)
 - [Exact batch inventory](<../../provenance/migrations/2026-10-09/batch-inventory.json>)
 
+[Author choices for human agency and the scope of claims](AuthorChoices.md) is a separate, conditional Lean experiment. Its two criteria come from the author and leave the historical counts and source obligations unchanged.
+
 O04, O25 and the first-occurrence debt stay open. The finished publication and candidate have different hashes. This migration preserves their distinction and does not establish a new final-publication source rebind.
 
 [Replay instructions](../../REPRODUCE.md) · [Current CI](https://github.com/Grativy6/PAL-Lean-Audit/actions) · [All papers](../INDEX.md).
