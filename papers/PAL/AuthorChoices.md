@@ -45,7 +45,7 @@ This experiment adds no source card, attack-run result, adoption decision or cha
 
 ## Replay
 
-The model imports no other Lean modules. With the repository's pinned Lean 4.32.1, the first command checks it directly. In a prepared Lake checkout the remaining commands build the module, print the dependency sets and replay its declarations.
+The model needs only the Lean prelude and has its own [replay check](../../.github/workflows/author-choices.yml). The historical `Experiments.lean` stays frozen. With the repository's pinned Lean 4.32.1, the first command checks it directly. In a prepared Lake checkout the remaining commands build the module, print the dependency sets and replay its declarations.
 
 ```sh
 lean -DwarningAsError=true Experiments/AuthorChoices.lean
